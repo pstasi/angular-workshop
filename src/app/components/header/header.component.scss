@@ -1,0 +1,31 @@
+header {
+  display: flex;
+  padding-inline: 16px;
+  padding-block: 8px;
+  background-color: #333;
+  color: white;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 200;
+  font-size: large;
+}
+
+nav {
+  &:hover{
+    cursor: pointer;
+  }
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  &:hover {
+    color: rgb(70, 70, 71);
+  }
+}

@@ -1,0 +1,4 @@
+<app-greeting [message] = "homeMessage()"/>
+<h1>{{homeMessage()}}</h1>
+<app-counter/>
+<input id="inputTextBox" placeholder="Enter name here" type="text" (keyup)="keyUpHandler($event)" #myInput (input)="onInput(myInput.value)"/>

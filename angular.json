@@ -3,12 +3,10 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "first-gn-app": {
+    "angular-workshop": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
-          "inlineTemplate": true,
-          "inlineStyle": true,
           "style": "scss"
         }
       },
@@ -19,7 +17,7 @@
         "build": {
           "builder": "@angular-devkit/build-angular:application",
           "options": {
-            "outputPath": "dist/first-gn-app",
+            "outputPath": "dist/angular-workshop",
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": [
@@ -66,10 +64,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "first-gn-app:build:production"
+              "buildTarget": "angular-workshop:build:production"
             },
             "development": {
-              "buildTarget": "first-gn-app:build:development"
+              "buildTarget": "angular-workshop:build:development"
             }
           },
           "defaultConfiguration": "development"
